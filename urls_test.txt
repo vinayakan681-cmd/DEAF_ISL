@@ -1,0 +1,6 @@
+FAIL: https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float16/latest/efficientdet_lite0.task - HTTP Error 404: Not Found
+FAIL: https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float16/1/efficientdet_lite0.task - HTTP Error 404: Not Found
+FAIL: https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/int8/1/efficientdet_lite0.task - HTTP Error 404: Not Found
+FAIL: https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float32/1/efficientdet_lite0.task - HTTP Error 404: Not Found
+OK: https://storage.googleapis.com/mediapipe-tasks/object_detector/efficientdet_lite0_uint8.tflite
+OK: https://storage.googleapis.com/mediapipe-tasks/object_detector/efficientdet_lite2_uint8.tflite
